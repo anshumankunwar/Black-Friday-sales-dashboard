@@ -2,7 +2,7 @@
 
 An interactive Streamlit dashboard analyzing customer purchasing behavior across **5,891 unique shoppers** from the Black Friday retail dataset. Built to uncover actionable insights across demographics, city tiers, residence stability, occupations, and product categories.
 
-**Live Dashboard:** [Add your Streamlit Cloud link here once deployed]
+**Live Dashboard:** https://black-friday-sales-dashboard-nrk6y9twaagmnstq6c6omd.streamlit.app/
 
 ---
 
