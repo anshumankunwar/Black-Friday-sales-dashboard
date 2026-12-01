@@ -35,7 +35,7 @@ The app is organized into 5 interactive tabs:
 
 ## Run Locally
 ```bash
-git clone [https://github.com/YOUR_USERNAME/black-friday-sales-dashboard.git](https://github.com/YOUR_USERNAME/black-friday-sales-dashboard.git)
+git clone [https://github.com/YOUR_USERNAME/black-friday-sales-dashboard.git](https://github.com/anshumankunwar/black-friday-sales-dashboard.git)
 cd black-friday-sales-dashboard
 pip install -r requirements.txt
 streamlit run app.py
