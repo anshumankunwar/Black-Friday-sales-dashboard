@@ -1,2 +1,41 @@
-# Black-Friday-sales-dashboard
-A dashboard created on Black Friday sales dataset
+# Black Friday Sales Analysis Dashboard
+
+An interactive Streamlit dashboard analyzing customer purchasing behavior across **5,891 unique shoppers** from the Black Friday retail dataset. Built to uncover actionable insights across demographics, city tiers, residence stability, occupations, and product categories.
+
+**Live Dashboard:** [Add your Streamlit Cloud link here once deployed]
+
+---
+
+## Dashboard Structure
+The app is organized into 5 interactive tabs:
+1. **Age&Gender:** Gender and age-group distribution alongside average spend comparisons.
+2. **City Analysis:** Customer volume, total sales share, and average spend across City Tiers A, B, and C.
+3. **Residence Stability:** Purchasing trends based on how long customers have lived in their current city.
+4. **Occupation Analysis:** Customer volume vs. average spend across 21 occupation segments.
+5. **Product Categories:** Demand distribution across Product Categories 1, 2, and 3 by city and occupation.
+
+---
+
+## Key Business Insights
+* **Age&Gender:** Male shoppers drive the majority of sales volume, though female shoppers spend slightly more per customer on average. The **26–35 age group** is the top-spending segment.
+* **City Tiers:** **City C** accounts for over half of total customer volume, while **City B** customers are the highest spenders—averaging **~$32.5k more than City C** and **~$65.6k more than City A** per customer.
+* **Residence Stability:** Newcomers (1 year or less in the city) make up roughly half of the customer base, while long-term residents spend slightly more on average—highlighting a strong retention opportunity.
+* **Occupations:** Customer volume is concentrated but in a few occupations (4, 0, 7, 1, 17) the count is high, whereas **Occupations 18 and 19** record the highest average spend despite being niche segments.
+* **Products:** **Product Category 2** is consistently the most popular category across all cities and occupation groups.
+
+---
+
+## Tech Stack
+* **Language:** Python
+* **Data Processing:** Pandas
+* **Visualization:** Matplotlib, Seaborn
+* **Web App:** Streamlit
+
+---
+
+## Run Locally
+```bash
+git clone [https://github.com/YOUR_USERNAME/black-friday-sales-dashboard.git](https://github.com/YOUR_USERNAME/black-friday-sales-dashboard.git)
+cd black-friday-sales-dashboard
+pip install -r requirements.txt
+streamlit run app.py
