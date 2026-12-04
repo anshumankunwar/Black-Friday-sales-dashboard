@@ -35,6 +35,11 @@ The app is organized into 5 interactive tabs:
 
 ## Run Locally
 ```bash
+
+<img width="1821" height="818" alt="Screenshot_20261204142155" src="https://github.com/user-attachments/assets/6e0e21c0-b947-4426-9578-a1f2e6548a3e" />
+<img width="1765" height="799" alt="Screenshot_20261204142320" src="https://github.com/user-attachments/assets/e51cec59-4a27-4384-aade-7dd58234f042" />
+<img width="1196" height="846" alt="Screenshot_20261204142349" src="https://github.com/user-attachments/assets/d924b737-54d4-495b-bf22-bdcd6603dc4e" />
+
 git clone [https://github.com/anshumankunwar/black-friday-sales-dashboard.git](https://github.com/anshumankunwar/black-friday-sales-dashboard.git)
 cd black-friday-sales-dashboard
 pip install -r requirements.txt
