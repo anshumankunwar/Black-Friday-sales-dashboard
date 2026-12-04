@@ -32,14 +32,13 @@ The app is organized into 5 interactive tabs:
 * **Web App:** Streamlit
 
 ---
+<img width="1821" height="818" alt="Screenshot_20261204142155" src="https://github.com/user-attachments/assets/f346f318-0f49-443f-97e5-f94524a5cb3e" />
+<img width="1765" height="799" alt="Screenshot_20261204142320" src="https://github.com/user-attachments/assets/ac2a8635-0537-477d-8dee-e41145ff05c3" />
+<img width="1196" height="846" alt="Screenshot_20261204142349" src="https://github.com/user-attachments/assets/ec1482bb-dd65-49a7-8eb7-1e975fa93ec0" />
 
 ## Run Locally
+
 ```bash
-
-<img width="1821" height="818" alt="Screenshot_20261204142155" src="https://github.com/user-attachments/assets/6e0e21c0-b947-4426-9578-a1f2e6548a3e" />
-<img width="1765" height="799" alt="Screenshot_20261204142320" src="https://github.com/user-attachments/assets/e51cec59-4a27-4384-aade-7dd58234f042" />
-<img width="1196" height="846" alt="Screenshot_20261204142349" src="https://github.com/user-attachments/assets/d924b737-54d4-495b-bf22-bdcd6603dc4e" />
-
 git clone [https://github.com/anshumankunwar/black-friday-sales-dashboard.git](https://github.com/anshumankunwar/black-friday-sales-dashboard.git)
 cd black-friday-sales-dashboard
 pip install -r requirements.txt
