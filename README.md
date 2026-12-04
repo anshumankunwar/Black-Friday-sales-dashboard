@@ -34,9 +34,11 @@ The app is organized into 5 interactive tabs:
 ---
 <img width="1821" height="818" alt="Screenshot_20261204142155" src="https://github.com/user-attachments/assets/f346f318-0f49-443f-97e5-f94524a5cb3e" />
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <img width="1765" height="799" alt="Screenshot_20261204142320" src="https://github.com/user-attachments/assets/ac2a8635-0537-477d-8dee-e41145ff05c3" />
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <img width="1196" height="846" alt="Screenshot_20261204142349" src="https://github.com/user-attachments/assets/ec1482bb-dd65-49a7-8eb7-1e975fa93ec0" />
 
